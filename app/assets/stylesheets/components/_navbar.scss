@@ -1,12 +1,72 @@
-.navbar-lewagon {
+.watchlist-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+
+  display: flex;
   justify-content: space-between;
-  background: white;
-}
+  align-items: center;
+  padding: 24px 5%;
 
-.navbar-lewagon .navbar-collapse {
-  flex-grow: 0;
-}
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.8),
+    transparent
+  );
 
-.navbar-lewagon .navbar-brand img {
-  width: 40px;
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .watchlist-logo {
+    font-family: $headers-font;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: $ivory;
+    text-decoration: none;
+
+    span {
+      color: $gold;
+    }
+  }
+
+  .navbar-links {
+    display: flex;
+    gap: 28px;
+
+    a {
+      color: $silver;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: $ivory;
+      }
+    }
+  }
+
+  .new-list-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: $ivory;
+    color: $cinema-black;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: $gold;
+    }
+  }
 }

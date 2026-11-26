@@ -1,0 +1,22 @@
+<section class="explore-movies">
+  <h2>Explore Movies</h2>
+
+  <div class="movies-carousel">
+    <% @movies.each do |movie| %>
+      <div class="movie-card">
+
+        <%= image_tag movie.poster_url, alt: movie.title %>
+
+        <div class="movie-info">
+          <h3><%= movie.title %></h3>
+
+          <span class="movie-rating">
+            <i class="fa-solid fa-star"></i>
+            <%= movie.rating.round(1) %>
+          </span>
+        </div>
+
+      </div>
+    <% end %>
+  </div>
+</section>

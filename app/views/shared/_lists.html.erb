@@ -1,0 +1,32 @@
+<section class="my-lists" id="my-lists">
+  <h2>My Lists</h2>
+
+  <div class="lists-carousel">
+    <% @lists.each do |list| %>
+
+      <%= link_to list_path(list), class: "list-card" do %>
+
+        <% if list.movies.first&.backdrop_url.present? %>
+          <%= image_tag list.movies.first.backdrop_url,
+              class: "list-cover" %>
+        <% else %>
+          <div class="list-placeholder">
+            <i class="fa-solid fa-film"></i>
+          </div>
+        <% end %>
+
+        <div class="list-info">
+          <h3><%= list.name %></h3>
+          <span><%= pluralize(list.movies.count, "movie") %></span>
+        </div>
+
+      <% end %>
+
+    <% end %>
+
+    <%= link_to new_list_path, class: "create-list-card" do %>
+      <i class="fa-solid fa-plus"></i>
+      <span>Create a list</span>
+    <% end %>
+  </div>
+</section>

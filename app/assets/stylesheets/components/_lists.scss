@@ -1,0 +1,94 @@
+.my-lists {
+  padding: 24px 5% 60px;
+
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: $ivory;
+    margin-bottom: 24px;
+  }
+
+  .lists-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+    padding: 12px 0;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .list-card {
+    flex: 0 0 280px;
+    background-color: $charcoal;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+    }
+  }
+
+  .list-cover,
+  .list-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .list-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $graphite;
+    color: $silver;
+    font-size: 36px;
+  }
+
+  .list-info {
+    padding: 16px;
+
+    h3 {
+      font-size: 18px;
+      font-weight: 500;
+      color: $ivory;
+      margin-bottom: 6px;
+    }
+
+    span {
+      font-size: 13px;
+      color: $silver;
+    }
+  }
+
+  .create-list-card {
+    flex: 0 0 280px;
+    min-height: 235px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px dashed $silver;
+    border-radius: 12px;
+    color: $silver;
+    text-decoration: none;
+    transition: all 0.3s ease;
+
+    i {
+      font-size: 28px;
+      color: $gold;
+    }
+
+    &:hover {
+      background-color: $charcoal;
+      border-color: $gold;
+      color: $ivory;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<nav class="watchlist-navbar">
+  <div class="navbar-left">
+    <%= link_to lists_path, class: "watchlist-logo" do %>
+      watchlist<span>.</span>
+    <% end %>
+
+    <div class="navbar-links">
+      <%= link_to "Home", lists_path %>
+      <%= link_to "My Lists", lists_path(anchor: "my-lists") %>
+    </div>
+  </div>
+
+  <%= link_to new_list_path, class: "new-list-button" do %>
+    <i class="fa-solid fa-plus"></i>
+    New List
+  <% end %>
+</nav>

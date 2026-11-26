@@ -1,6 +1,8 @@
 class ListsController < ApplicationController
   def index
     @lists = List.all
+    @movies = Movie.all
+    @featured_movie = Movie.where.not(backdrop_url: [nil, ""]).order(rating: :desc).first
   end
 
   def show

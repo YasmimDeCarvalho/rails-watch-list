@@ -1,0 +1,55 @@
+.explore-movies {
+  padding: 24px 5% 40px;
+
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: $ivory;
+    margin-bottom: 24px;
+  }
+
+  .movies-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 12px 0;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .movie-card {
+    flex: 0 0 180px;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+    }
+
+    img {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  }
+
+  .movie-info {
+    padding: 12px 0;
+
+    h3 {
+      font-size: 15px;
+      font-weight: 500;
+      color: $ivory;
+      margin-bottom: 6px;
+    }
+  }
+
+  .movie-rating {
+    color: $gold;
+    font-size: 13px;
+  }
+}

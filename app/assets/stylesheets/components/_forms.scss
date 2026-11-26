@@ -1,0 +1,92 @@
+.form-page {
+  min-height: 100vh;
+  padding: 140px 5% 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .form-container {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: $silver;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 28px;
+
+    &:hover {
+      color: $ivory;
+    }
+  }
+
+  h1 {
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    margin-bottom: 32px;
+    color: $ivory;
+  }
+
+  .form-label {
+    color: $ivory;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+
+  .form-control,
+    .form-select {
+    background-color: $charcoal;
+    border: 1px solid $graphite;
+    border-radius: 8px;
+    color: $ivory;
+    padding: 14px 16px;
+
+    &::placeholder {
+      color: $silver;
+    }
+
+    &:focus {
+      border-color: $gold;
+      box-shadow: none;
+    }
+  }
+
+  .form-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 16px;
+    background-color: $ivory;
+    color: $cinema-black;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: $gold;
+    }
+  }
+
+  .form-subtitle {
+  color: $silver;
+  font-size: 16px;
+  margin-top: -20px;
+  margin-bottom: 32px;
+  }
+
+  textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+
+  .form-select {
+    color-scheme: dark;
+  }
+}

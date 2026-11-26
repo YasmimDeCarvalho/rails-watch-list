@@ -1,8 +1,22 @@
-<h1>Create a new list</h1>
+<div class="form-page">
+  <div class="form-container">
 
-<%= simple_form_for @list do |f| %>
-  <%= f.input :name %>
-  <%= f.submit "Create list", class: "btn btn-primary" %>
-<% end %>
+    <%= link_to lists_path, class: "back-link" do %>
+      <i class="fa-solid fa-arrow-left"></i>
+      Back to lists
+    <% end %>
 
-<%= link_to "Back to lists", lists_path %>
+    <h1>Create a list</h1>
+
+    <%= simple_form_for @list do |f| %>
+
+      <%= f.input :name,
+          label: "List name",
+          placeholder: "e.g. Weekend Movies" %>
+
+      <%= f.submit "Create list", class: "form-button" %>
+
+    <% end %>
+
+  </div>
+</div>
