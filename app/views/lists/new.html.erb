@@ -14,6 +14,11 @@
           label: "List name",
           placeholder: "e.g. Weekend Movies" %>
 
+      <%= f.input :photo,
+          as: :file,
+          label: "Cover image",
+          input_html: { accept: "image/*" } %>
+
       <%= f.submit "Create list", class: "form-button" %>
 
     <% end %>

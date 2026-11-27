@@ -113,4 +113,18 @@
       background-color: #B94040;
     }
   }
+
+  .list-show-cover {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 24px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
 }

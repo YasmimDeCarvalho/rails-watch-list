@@ -6,9 +6,15 @@
 
       <%= link_to list_path(list), class: "list-card" do %>
 
-        <% if list.movies.first&.backdrop_url.present? %>
+        <% if list.photo.attached? %>
+          <%= image_tag list.photo,
+              class: "list-cover",
+              alt: list.name %>
+
+        <% elsif list.movies.first&.backdrop_url.present? %>
           <%= image_tag list.movies.first.backdrop_url,
               class: "list-cover" %>
+
         <% else %>
           <div class="list-placeholder">
             <i class="fa-solid fa-film"></i>

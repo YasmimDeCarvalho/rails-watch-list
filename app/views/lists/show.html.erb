@@ -5,6 +5,12 @@
     Back to lists
   <% end %>
 
+  <% if @list.photo.attached? %>
+    <div class="list-show-cover">
+      <%= image_tag @list.photo, alt: @list.name %>
+    </div>
+  <% end %>
+
   <div class="list-header">
     <div>
       <h1><%= @list.name %></h1>
